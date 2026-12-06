@@ -2140,6 +2140,12 @@
   "title": "地理 七年级上册",
   "base": "/books/dili-7s/",
   "lessons": {
+   "space": {
+    "title": "中国太空探索成就",
+    "fig": "图1.4",
+    "sec": "第一节 地球的宇宙环境",
+    "cap": "中国太空探索成就举例"
+   },
    "cosmos": {
     "title": "太阳系和银河系",
     "fig": "图1.1",
@@ -2185,6 +2191,17 @@
    }
   },
   "spots": [
+   {
+    "lesson": "space",
+    "page": 13,
+    "bbox": [
+     60,
+     160,
+     432,
+     682
+    ],
+    "label": "图1.4 · 翻开活页"
+   },
    {
     "lesson": "cosmos",
     "page": 10,
